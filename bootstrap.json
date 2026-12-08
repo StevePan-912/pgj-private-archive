@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "buildId": "74ccf43800123735",
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "fRoo9g/b3k1E8j9Nzobh/A=="
+  },
+  "cipher": "AES-256-GCM",
+  "manifest": {
+    "file": "vault/74ccf43800123735-manifest.enc",
+    "iv": "j97l4UovC1xPgkWe"
+  }
+}
